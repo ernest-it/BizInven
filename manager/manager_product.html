@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BizInven — Product Editor</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../logo.png" alt="BizInven logo">
+        </div>
+        <div>
+          <div class="h-title">BizInven</div>
+          <div class="h-sub">Product Editor</div>
+        </div>
+      </a>
+      
+      <nav class="main-nav">
+        <a href="manager_home.html">Dashboard</a>
+        <a href="manager_inventory.html">Inventory</a>
+        <a href="manager_low_inventory.html">Low Inventory</a>
+        <a href="manager_charts.html">Charts</a>
+        <a href="manager_error_logs.html">Errors</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h2 class="headline">Edit Product: SKU-0012</h2>
+      <p class="muted">Update product information and pricing.</p>
+
+      <form action="manager_product.html" method="get">
+        <input type="hidden" name="saved" value="true">
+        
+        <section style="margin-top:16px;">
+          <h3 class="headline">Product Details</h3>
+          
+          <div class="form-row">
+            <label class="kv">Product Name</label>
+            <input class="input" value="Black T-Shirt — Medium" required>
+          </div>
+
+          <div class="form-row">
+            <label class="kv">SKU</label>
+            <input class="input" value="SKU-0012" readonly>
+          </div>
+          
+          <div class="form-row">
+            <label class="kv">UPC Barcode</label>
+            <input class="input" value="0123456789012">
+          </div>
+          
+          <div class="form-row">
+            <label class="kv">Category</label>
+            <select class="input">
+              <option selected>Apparel</option>
+              <option>Accessories</option>
+              <option>Footwear</option>
+            </select>
+          </div>
+          
+          <div class="form-row">
+            <label class="kv">Price ($)</label>
+            <input class="input" type="number" step="0.01" value="19.99">
+          </div>
+
+          <div class="btn-group" style="margin-top:12px;">
+            <button class="btn" type="submit">Save Product Details</button>
+            <a class="btn secondary" href="manager_inventory.html">Cancel</a>
+          </div>
+        </section>
+      </form>
+      
+      <section style="margin-top:30px; padding-top:20px; border-top: 1px solid #f3f5f7;">
+        <h3 class="headline">Stock & Transfer</h3>
+        <p class="muted">Current Qty: 12 units (Floor: 8, Warehouse: 4)</p>
+        
+        <form action="manager_transfer_complete.html" method="post">
+          <div class="form-row" style="margin-top:10px;">
+            <label class="kv">Transfer Quantity</label>
+            <input class="input" type="number" value="1" min="1" required>
+          </div>
+
+          <div class="form-row">
+            <label class="kv">Transfer From</label>
+            <select class="input">
+              <option selected disabled>Select origin</option>
+              <option>Warehouse</option>
+              <option>Floor</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label class="kv">Transfer To</label>
+            <select class="input">
+              <option selected disabled>Select destination</option>
+              <option>Warehouse</option>
+              <option>Floor</option>
+            </select>
+          </div>
+
+          <div class="btn-group" style="margin-top:12px;">
+            <button class="btn" style="background-color:var(--accent-2);" type="submit">Initiate Transfer</button>
+          </div>
+        </form>
+      </section>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const params = new URLSearchParams(window.location.search);
+          if (params.get('saved') === 'true') {
+            const saveMessage = document.createElement('div');
+            saveMessage.className = 'card';
+            saveMessage.style.cssText = 'margin-top:12px; border-left:4px solid var(--accent-2); background:#f0fdfa;';
+            saveMessage.innerHTML = '<strong>Success!</strong> Product details saved.';
+            // Insert message at the top of the main card
+            document.querySelector('main').insertBefore(saveMessage, document.querySelector('form'));
+          }
+        });
+      </script>
+    </main>
+    <div class="footer">BizInven &copy; 2025.</div>
+  </div>
+</body>
+</html>

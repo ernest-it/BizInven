@@ -1,0 +1,237 @@
+/* =========================================================
+   BizInven — Mobile-first Employee UI + Desktop Manager UI
+   ========================================================= */
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* VARIABLES */
+:root {
+  --bg: #f5f7fa;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --accent-2: #0ea5a4;
+  --danger: #ef4444;
+  --light-gray: #f0f3f8;
+  --radius: 14px;
+  --max-width: 1100px;
+  --gap: 18px;
+  --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.06);
+  --shadow-strong: 0 6px 20px rgba(0, 0, 0, 0.12);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* BASE */
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 100%;
+  padding: 12px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: var(--gap);
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.logo img { width: 100%; height: 100%; object-fit: contain; }
+.h-title { font-size: 20px; font-weight: 700; }
+.h-sub { font-size: 13px; color: var(--muted); }
+
+/* NAV */
+.main-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.main-nav a {
+  flex: 1 1 auto;
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--light-gray);
+  font-size: 14px;
+  white-space: nowrap;
+}
+.main-nav a.active { background: #e8f0ff; color: var(--accent); }
+
+/* CARD */
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 12px; 
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 16px;
+}
+
+/* TEXT */
+.headline { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+.kv, .muted { font-size: 13px; color: var(--muted); }
+
+/* FORMS */
+.form-row { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.input {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #d8dce3;
+  font-size: 16px;
+  width: 100%;
+}
+.input:focus { border-color: var(--accent); outline: none; }
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  margin-top: 8px;
+}
+.btn.secondary { background: var(--light-gray); color: var(--accent); }
+.btn.warn { background: var(--danger); }
+
+/* UTILS */
+.row { display: flex; flex-direction: column; gap: 10px; }
+.right { margin-left: 0; }
+.btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick-stat { display: flex; flex-direction: row; justify-content: space-between; align-items: center; gap: 12px; }
+.quick-stat .btn { width: auto; margin-top: 0; min-width: 80px; padding: 10px; font-size: 13px; }
+
+/* TABLE OPTIMIZATION */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  table-layout: fixed; 
+}
+
+.table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 11px; 
+  padding: 4px 2px;
+  vertical-align: bottom;
+}
+
+.table td {
+  padding: 8px 2px; 
+  font-size: 12px; 
+  border-bottom: 1px solid #eceff3;
+  vertical-align: middle;
+  word-wrap: break-word; 
+  overflow-wrap: break-word;
+}
+
+.table th:nth-child(1) { width: 30%; } 
+.table th:nth-child(2) { width: 22%; } 
+.table th:nth-child(3) { width: 15%; } 
+.table th:nth-child(4) { width: 10%; } 
+.table th:last-child   { width: 23%; text-align: right; } 
+
+.table td:last-child { text-align: right; }
+
+.table .btn {
+  margin-top: 0;
+  padding: 6px 10px;
+  font-size: 11px;
+  width: auto;
+  display: inline-block;
+}
+
+/* MASTER FOOTER (The Trick) */
+.footer {
+  text-align: center;
+  margin-top: 12px;
+  padding-bottom: 20px;
+  
+  /* Hides any specific text currently in the HTML */
+  font-size: 0; 
+  color: transparent; 
+}
+
+.footer::after {
+  /* This text will now appear on EVERY page automatically */
+  content: "BizInven © 2025. All Rights Reserved.";
+  
+  /* Restores visibility for this specific text */
+  font-size: 12px;
+  color: var(--muted);
+  display: block;
+}
+
+/* Chart Container */
+.chart-container { position: relative; height: 250px; width: 100%; }
+
+/* Scanner */
+.scanner-viewport {
+  width: 100%; height: 220px; background-color: #1e293b; border-radius: 12px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #94a3b8; margin-bottom: 18px; position: relative; overflow: hidden; border: 2px solid #334155;
+}
+.scan-line {
+  width: 85%; height: 2px; background: var(--danger); box-shadow: 0 0 8px var(--danger);
+  position: absolute; top: 50%; animation: scan-anim 2s infinite linear;
+}
+@keyframes scan-anim { 0% { transform: translateY(-60px); opacity: 0.1; } 50% { opacity: 1; } 100% { transform: translateY(60px); opacity: 0.1; } }
+.camera-icon { font-size: 32px; margin-bottom: 8px; opacity: 0.5; }
+
+/* =========================================================
+   DESKTOP OVERRIDES
+   ========================================================= */
+@media (min-width: 900px) {
+  .container { max-width: var(--max-width); padding: 0 24px; margin: 36px auto; }
+  .header { flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+  .main-nav a { flex: none; padding: 11px 16px; font-size: 15px; }
+  .grid { display: grid; grid-template-columns: 1fr 340px; gap: var(--gap); }
+  .btn { width: auto; padding: 11px 16px; font-size: 15px; margin-top: 0; }
+  .btn-group { gap: 12px; }
+  .row { flex-direction: row; align-items: center; gap: 18px; }
+  .right { margin-left: auto; }
+  
+  .table { table-layout: auto; }
+  .table th, .table td { padding: 12px 16px; font-size: 15px; }
+  .table .btn { padding: 8px 14px; font-size: 13px; }
+}

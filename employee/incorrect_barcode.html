@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Barcode Not Found</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="employee_home.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Scan Error</div></div></a>
+      <nav class="main-nav">
+        <a href="employee_home.html">Home</a>
+        <a href="employee_inventory.html" class="active">Inventory</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h2 class="headline" style="color:var(--danger);">Barcode Not Found</h2>
+      <p class="muted">The SKU or barcode you scanned was not found in the active inventory system. Please ensure the code is correct.</p>
+      
+      <div style="margin-top:16px;">
+        <strong>Code Entered:</strong> <span style="font-family:monospace; color:var(--text);">0123456789012</span>
+      </div>
+
+      <div class="btn-group" style="margin-top:20px; flex-direction:column;">
+        <a class="btn" href="barcode_search.html">Try Scanning Again</a>
+        <a class="btn secondary" href="employee_inventory.html">View Inventory List</a>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Inventory</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Inventory</div></div></a>
+      <nav class="main-nav">
+        <a href="manager_home.html">Dashboard</a>
+        <a href="manager_inventory.html" class="active">Inventory</a>
+        <a href="manager_low_inventory.html">Low Inventory</a>
+        <a href="manager_charts.html">Charts</a>
+        <a href="manager_error_logs.html">Errors</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <div class="quick-stat">
+        <h2 class="headline">Inventory</h2>
+        <div class="btn-group">
+          <a class="btn secondary" href="manager_barcode_search.html">Scan</a>
+          <a class="btn" href="manager_add_product.html">+ New</a>
+        </div>
+      </div>
+
+      <table class="table" style="margin-top:12px;">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>SKU</th>
+            <th>Loc</th>
+            <th>Qty</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Black T-Shirt - M</td>
+            <td>SKU-0012</td>
+            <td>Floor</td>
+            <td>12</td>
+            <td><a class="btn" href="manager_product.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td>Blue Cap</td>
+            <td>SKU-0499</td>
+            <td>Back</td>
+            <td>2</td>
+            <td><a class="btn" href="manager_product.html">Edit</a></td>
+          </tr>
+          <tr>
+            <td>Leather Belt</td>
+            <td>SKU-0191</td>
+            <td>Floor</td>
+            <td>6</td>
+            <td><a class="btn" href="manager_product.html">Edit</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="footer">BizInven &copy; 2025. Data last updated 10 minutes ago.</div>
+  </div>
+</body>
+</html>

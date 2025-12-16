@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — My Reports</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Employee</div></div></a>
+      <nav class="main-nav">
+        <a href="employee_home.html">Home</a>
+        <a href="employee_inventory.html">Inventory</a> 
+        <a href="employee_error_log.html" class="active">Errors</a> 
+      </nav>
+    </header>
+
+    <div class="card">
+      <div class="row" style="align-items:center;">
+        <h2 class="headline">My Error Reports</h2>
+        <div class="right">
+          <a class="btn" href="employee_report_error.html">+ New Report</a>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Issue</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Oct 12</td>
+              <td>Scanner frozen</td>
+              <td><span class="badge">Resolved</span></td>
+              <td style="text-align:right;"><a class="btn secondary" href="employee_error_detail.html">View</a></td>
+            </tr>
+            <tr>
+              <td>Oct 10</td>
+              <td>Inventory Count</td>
+              <td><span class="badge warn">Open</span></td>
+              <td style="text-align:right;"><a class="btn secondary" href="employee_error_detail.html">View</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

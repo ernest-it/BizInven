@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Error Logs</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Errors</div></div>
+      </a>
+      
+      <nav class="main-nav">
+        <a href="manager_home.html">Dashboard</a>
+        <a href="manager_inventory.html">Inventory</a>
+        <a href="manager_low_inventory.html">Low Inventory</a>
+        <a href="manager_charts.html">Charts</a>
+        <a href="manager_error_logs.html" class="active">Errors</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h2 class="headline">Error Logs</h2>
+      <p class="muted">All system errors and unresolved issues.</p>
+
+      <div class="table-wrapper">
+        <table class="table">
+          <thead><tr><th>Time</th><th>Error</th><th>Priority</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>11:02</td>
+              <td>Scanner frozen</td>
+              <td><span class="badge warn">High</span></td>
+              <td><span class="kv">Open</span></td>
+              <td><a class="btn" href="manager_error_detail.html">Manage</a></td>
+            </tr>
+            <tr>
+              <td>09:10</td>
+              <td>Failed transfer</td>
+              <td><span class="badge">Low</span></td>
+              <td><span class="kv">Resolved</span></td>
+              <td><a class="btn secondary" href="manager_error_detail.html">View</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

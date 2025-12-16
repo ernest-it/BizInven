@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Manager Scan</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Manager Scan</div></div></a>
+      
+      <nav class="main-nav">
+        <a href="manager_home.html">Dashboard</a>
+        <a href="manager_inventory.html">Inventory</a>
+        <a href="manager_low_inventory.html">Low Inventory</a>
+        <a href="manager_charts.html">Charts</a>
+        <a href="manager_error_logs.html">Errors</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h2 class="headline">Scan Product</h2>
+      <p class="muted">Scan a barcode to edit details.</p>
+
+      <div class="scanner-viewport">
+        <div class="scan-line"></div>
+        <div class="camera-icon">📷</div>
+        <div style="font-size:13px;">Camera Active...</div>
+      </div>
+
+      <form action="manager_product.html" method="get">
+        <div class="form-row">
+          <label class="kv">Or enter manually</label>
+          <input name="sku" class="input" placeholder="e.g. SKU-0012 or 0123456789012">
+        </div>
+        <div class="btn-group" style="margin-top:12px;">
+            <button class="btn" type="submit">Search / Edit</button>
+            <a href="manager_inventory.html" class="btn secondary">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

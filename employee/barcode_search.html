@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Scan / Barcode Search</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="employee_home.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Scan</div></div></a>
+      
+      <nav class="main-nav">
+        <a href="employee_home.html">Home</a>
+        <a href="employee_inventory.html">Inventory</a> 
+        <a href="employee_error_log.html">Errors</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h2 class="headline">Scan Product</h2>
+      <p class="muted">Point your device camera at a barcode.</p>
+
+      <div class="scanner-viewport">
+        <div class="scan-line"></div>
+        <div class="camera-icon">📷</div>
+        <div style="font-size:13px;">Camera Active...</div>
+      </div>
+
+      <form action="employee_product.html" method="get">
+        <div class="form-row">
+          <label class="kv">Or enter manually</label>
+          <input name="sku" class="input" placeholder="e.g. SKU-0012 or 0123456789012">
+        </div>
+        <div class="btn-group" style="margin-top:12px;">
+            <button class="btn" type="submit">Search</button>
+            <a href="incorrect_barcode.html" class="btn secondary">Simulate Not Found</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

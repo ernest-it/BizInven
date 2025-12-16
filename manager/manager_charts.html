@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BizInven — Manager Charts</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../logo.png" alt="BizInven logo">
+        </div>
+        <div>
+          <div class="h-title">BizInven</div>
+          <div class="h-sub">Manager • Charts</div>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="manager_home.html">Dashboard</a>
+        <a href="manager_inventory.html">Inventory</a>
+        <a href="manager_low_inventory.html">Low Inventory</a>
+        <a href="manager_charts.html" class="active">Charts</a>
+        <a href="manager_error_logs.html">Errors</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h2 class="headline">Inventory Over Time</h2>
+      <p class="muted">
+        View inventory levels over the last three months.
+      </p>
+
+      <div class="form-row">
+        <label class="kv">Product SKU</label>
+        <input id="skuInput" class="input" placeholder="SKU-0012" value="SKU-0012">
+      </div>
+      
+      <div class="form-row">
+        <label class="kv">Location</label>
+        <select id="locationSelect" class="input">
+          <option value="floor">Floor</option>
+          <option value="warehouse">Warehouse</option>
+        </select>
+      </div>
+      
+      <div class="chart-container" style="margin-top:20px;">
+        <canvas id="inventoryLineChart"></canvas>
+      </div>
+
+    </div>
+
+    <div class="card">
+      <h2 class="headline">Category Distribution</h2>
+      <p class="muted">
+        Breakdown of current stock value.
+      </p>
+      
+      <div class="chart-container" style="margin-top:20px;">
+        <canvas id="categoryPieChart"></canvas>
+      </div>
+    </div>
+    
+    <div class="footer">BizInven &copy; 2025.</div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <script>
+    const lineCtx = document.getElementById('inventoryLineChart');
+    const lineChart = new Chart(lineCtx, {
+      type: 'line',
+      data: {
+        labels: ['3 Months Ago', '2 Months Ago', 'Last Month'],
+        datasets: [{
+          label: 'Stock Quantity',
+          data: [12, 8, 4],
+          borderColor: 'rgba(37, 99, 235, 1)',
+          backgroundColor: 'rgba(37, 99, 235, 0.2)',
+          tension: 0.4,
+          fill: true
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: { y: { beginAtZero: true } }
+      }
+    });
+
+    const pieCtx = document.getElementById('categoryPieChart');
+    const pieChart = new Chart(pieCtx, {
+      type: 'pie',
+      data: {
+        labels: ['Apparel', 'Accessories', 'Footwear'],
+        datasets: [{
+          data: [40, 35, 25],
+          backgroundColor: [
+            'rgba(37, 99, 235, 1)',
+            'rgba(14, 165, 164, 1)',
+            'rgba(239, 68, 68, 1)'
+          ],
+          hoverOffset: 4
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+      }
+    });
+  </script>
+</body>
+</html>

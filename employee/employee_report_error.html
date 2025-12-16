@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BizInven — Report Error</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Employee</div></div></a>
+      
+      <nav class="main-nav">
+        <a href="employee_home.html">Home</a>
+        <a href="employee_inventory.html">Inventory</a> 
+        <a href="employee_error_log.html" class="active">Errors</a> 
+      </nav>
+    </header>
+
+    <div class="card">
+      <h2 class="headline">Report a System Error</h2>
+      <p class="muted">Use this form to quickly report unexpected system behavior, inventory discrepancies, or broken equipment.</p>
+
+      <form action="error_submitted.html" method="get" style="margin-top:14px;">
+        
+        <div class="form-row">
+          <label class="kv">Error Title (Summary)</label>
+          <input name="title" class="input" placeholder="e.g., 'Barcode scanner is frozen'" required>
+        </div>
+
+        <div class="form-row">
+          <label class="kv">Urgency Level</label>
+          <select name="urgency" class="input">
+            <option value="low">Low - Just letting you know</option>
+            <option value="medium" selected>Medium - Needs fixing soon</option>
+            <option value="high">High - Cannot continue work</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label class="kv">System / Area Affected</label>
+          <select name="area" class="input" required>
+            <option value="" disabled selected>Select an area...</option>
+            <option value="inventory">Inventory Management (Stock counts, Transfers)</option>
+            <option value="hardware">Hardware (Scanner, Printer, POS)</option>
+            <option value="ui">User Interface / Page Glitch</option>
+            <option value="other">Other / General System Failure</option>
+          </select>
+        </div>
+        
+        <div class="form-row">
+          <label class="kv">Related SKU / Barcode (Optional)</label>
+          <input name="sku" class="input" placeholder="e.g., SKU-0012">
+        </div>
+
+        <div class="form-row">
+          <label class="kv">Detailed Description</label>
+          <textarea name="description" class="input" rows="4" placeholder="Describe what you were doing when the error occurred." required></textarea>
+        </div>
+
+        <div class="form-row">
+          <label class="kv">Attach Photo (Optional)</label>
+          <input type="file" accept="image/*" class="input" style="padding: 10px;">
+        </div>
+
+        <div class="btn-group" style="margin-top:20px;">
+            <button class="btn" type="submit">Submit Error Report</button>
+            <a href="employee_error_log.html" class="btn secondary">Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

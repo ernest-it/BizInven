@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BizInven — Employee Home</title>
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Employee</div></div></a>
+      <nav class="main-nav">
+        <a href="employee_home.html" class="active">Home</a>
+        <a href="employee_inventory.html">Inventory</a> 
+        <a href="employee_error_log.html">Errors</a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <main class="card">
+        <div class="row" style="align-items:flex-start;">
+          <div>
+            <h2 class="headline">Welcome, Employee</h2>
+            <div class="muted">Quickly scan items, transfer stock, and assist customers.</div>
+          </div>
+          <div class="right">
+            <span class="badge">On Shift</span>
+          </div>
+        </div>
+
+        <section style="margin-top:20px;"> 
+          <div class="btn-group" style="flex-direction:column;">
+            <a class="btn" href="barcode_search.html">Scan Product Barcode / SKU</a>
+            <a class="btn secondary" href="employee_inventory.html">View All Inventory</a>
+          </div>
+        </section>
+
+        <section style="margin-top:24px;"> 
+          <h3 class="headline">Recent Activity</h3>
+          <table class="table">
+            <thead><tr><th>Time</th><th>Action</th><th>SKU</th><th>User</th></tr></thead>
+            <tbody>
+              <tr><td>10:15</td><td>Update</td><td>SKU-0012</td><td>EMP-102</td></tr>
+              <tr><td>09:42</td><td>Scan</td><td>SKU-0499</td><td>EMP-114</td></tr>
+              <tr><td>08:55</td><td>Move</td><td>SKU-0191</td><td>EMP-102</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+
+      <aside class="card">
+        <h3 class="headline">Low Inventory</h3>
+        <div class="btn-group" style="flex-direction:column; gap:10px;"> 
+          <div class="item">
+            <div class="img">A1</div>
+            <div style="flex:1;">
+              <div class="row" style="flex-direction:row;">
+                <div><strong>Black T-Shirt - M</strong><div class="kv">SKU-0012</div></div>
+                <div class="right"><span class="badge warn">3 left</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="img">B2</div>
+            <div style="flex:1;">
+              <div class="row" style="flex-direction:row;">
+                <div><strong>Blue Cap</strong><div class="kv">SKU-0499</div></div>
+                <div class="right"><span class="badge warn">2 left</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <div class="footer">BizInven &copy; 2025.</div>
+  </div>
+</body>
+</html>

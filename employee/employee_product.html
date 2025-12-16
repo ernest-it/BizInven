@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Product: SKU-0012</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="employee_home.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Inventory</div></div></a>
+      
+      <nav class="main-nav">
+        <a href="employee_home.html">Home</a>
+        <a href="employee_inventory.html" class="active">Product Details</a>
+        <a href="employee_error_log.html">Errors</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <div style="display:flex; gap:18px; align-items:center;">
+        <div style="width:110px; height:110px; border-radius:10px; background:#f3f5f7; display:flex;align-items:center;justify-content:center;font-weight:700;">IMG</div>
+        <div style="flex:1;">
+          <h2 style="margin-bottom:6px;">Black T-Shirt — Medium</h2>
+          <div class="kv">SKU-0012 • UPC: 0123456789012</div>
+          <div style="margin-top:10px; display:flex; gap:10px; align-items:center;">
+            <div><strong>Qty in stock</strong><div class="kv">12 units</div></div>
+            <div><strong>Location</strong><div class="kv">Floor</div></div>
+          </div>
+        </div>
+      </div>
+
+    <section style="margin-top:16px;">
+      <h3 class="headline">Stock Adjustment / Transfer</h3>
+
+      <div class="form-row">
+        <label class="kv">Transfer From Location</label>
+        <select class="input">
+          <option selected disabled>Floor</option>
+          <option>Warehouse</option>
+        </select>
+      </div>
+      
+      <div class="form-row">
+        <label class="kv">Transfer To Location</label>
+        <select class="input">
+          <option selected disabled>Warehouse</option>
+          <option>Floor</option>
+          <option>Store 2</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label class="kv">Transfer/Adjustment Quantity</label>
+        <input class="input" type="number" placeholder="e.g. 5" required>
+      </div>
+
+      <div class="btn-group" style="margin-top:12px;">
+        <a class="btn" href="employee_transfer_complete.html">Record Transfer</a>
+        <a class="btn secondary" href="employee_inventory.html">Cancel / Back to Inventory</a>
+      </div>
+    </section>
+    </div>
+    <div class="footer">BizInven &copy; 2025. Stock transfers are recorded instantly.</div>
+  </div>
+</body>
+</html>

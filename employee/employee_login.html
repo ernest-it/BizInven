@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BizInven — Employee Login</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header" style="justify-content:center;">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../logo.png" alt="BizInven logo">
+        </div>
+        <div>
+          <div class="h-title">BizInven</div>
+          <div class="h-sub">Employee Login</div>
+        </div>
+      </a>
+    </header>
+
+    <div class="row" style="justify-content:center;">
+      <main class="card" style="max-width:420px;">
+        <h2 class="headline">Employee Sign In</h2>
+        <p class="muted">Sign in to scan and update inventory.</p>
+
+        <form action="employee_home.html" method="get" style="margin-top:14px;">
+          <div class="form-row">
+            <label class="kv">Employee ID</label>
+            <input class="input" placeholder="e.g. EMP-1024" required>
+          </div>
+
+          <div class="form-row">
+            <label class="kv">Password</label>
+            <input type="password" class="input" placeholder="********" required>
+          </div>
+
+          <div class="btn-group" style="margin-top:10px;">
+            <button class="btn" type="submit">Sign In</button>
+            <a href="employee_incorrect_login.html" class="btn secondary">Simulate incorrect login</a>
+          </div>
+        </form>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

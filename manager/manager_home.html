@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BizInven — Manager Dashboard</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../logo.png" alt="BizInven logo">
+        </div>
+        <div>
+          <div class="h-title">BizInven</div>
+          <div class="h-sub">Manager</div>
+        </div>
+      </a>
+      
+      <nav class="main-nav">
+        <a href="manager_home.html" class="active">Dashboard</a>
+        <a href="manager_inventory.html">Inventory</a>
+        <a href="manager_low_inventory.html">Low Inventory</a>
+        <a href="manager_charts.html">Charts</a>
+        <a href="manager_error_logs.html">Errors</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <h2 class="headline">Manager Dashboard</h2>
+      <div class="muted">Overview: reorder recommendations, error counts, and recent transfers.</div>
+
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px;"> 
+        
+        <div class="card quick-stat">
+          <div><strong>Reorder suggestions</strong><div class="kv">5 items flagged</div></div>
+          <a class="btn" href="manager_low_inventory.html">Review</a>
+        </div>
+
+        <div class="card quick-stat">
+          <div><strong>Error logs</strong><div class="kv">2 unresolved</div></div>
+          <a class="btn" href="manager_error_logs.html">Open</a>
+        </div>
+      </div>
+    </main>
+    
+    <div class="footer">BizInven &copy; 2025.</div>
+  </div>
+</body>
+</html>

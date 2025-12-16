@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Reports</title><link rel="stylesheet" href="../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="manager_home.html">
+        
+        <div class="logo">
+          <img src="../logo.png" alt="BizInven logo">
+        </div>
+        
+        <div><div class="h-title">BizInven</div><div class="h-sub">Reports</div></div></a>
+      <nav class="main-nav">
+        <a href="manager_home.html">Dashboard</a>
+        <a href="manager_low_inventory.html">Low Inventory</a>
+        <a href="manager_charts.html">Charts</a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <main class="card">
+        <h2 class="headline">Reports</h2>
+        <p class="muted">Quick analytics and logs for managers and staff.</p>
+
+        <div style="margin-top:14px;">
+          <div class="chart">Stock level trends (placeholder)</div>
+        </div>
+
+        <section style="margin-top:16px;">
+          <h3 class="headline">Quick Reports</h3>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn" href="manager_low_inventory.html">Low Inventory</a>
+            <a class="btn secondary" href="manager_charts.html">Charts</a>
+            <a class="btn secondary" href="manager_error_logs.html">Error Logs</a> 
+          </div>
+        </section>
+      </main>
+
+      <aside class="card">
+        <h3 class="headline">Report Filters</h3>
+        <div class="form-row">
+          <label class="kv">Date range</label>
+          <input class="input" placeholder="Last 30 days">
+        </div>
+        <div class="form-row">
+          <label class="kv">Location</label>
+          <select class="input"><option>All</option><option>Floor</option><option>Warehouse</option></select>
+        </div>
+        <div class="form-row">
+          <label class="kv">Minimum Qty</label>
+          <input class="input" placeholder="e.g. 5">
+        </div>
+        <button class="btn secondary" style="margin-top:10px;">Apply Filter</button>
+      </aside>
+    </div>
+    <div class="footer">BizInven &copy; 2025. Data processing powered by BizAnalytics.</div>
+  </div>
+</body>
+</html>

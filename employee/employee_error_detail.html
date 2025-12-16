@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>BizInven — Report Details</title><link rel="stylesheet" href="../../styles.css"></head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="../index.html">
+        <div class="logo">
+          <img src="../../logo.png" alt="BizInven logo">
+        </div>
+        <div><div class="h-title">BizInven</div><div class="h-sub">Employee</div></div></a>
+      <nav class="main-nav">
+        <a href="employee_home.html">Home</a>
+        <a href="employee_inventory.html">Inventory</a> 
+        <a href="employee_error_log.html" class="active">Errors</a> 
+      </nav>
+    </header>
+
+    <main class="card">
+      <div class="row">
+        <div>
+          <div class="kv">Oct 12</div>
+          <h2 class="headline">Barcode scanner frozen</h2>
+        </div>
+        <div class="right"><span class="badge">Resolved</span></div>
+      </div>
+      
+      <section style="margin-top:16px;">
+        <h3 class="headline">Your Description</h3>
+        <p class="muted">
+          I was scanning the new shipment of T-shirts and the scanner beeped three times and then the light turned off. It won't turn back on even after swapping the battery.
+        </p>
+      </section>
+
+      <section style="margin-top:24px; background:#f0fdfa; padding:16px; border-radius:12px; border-left:4px solid var(--accent-2);">
+        <h3 class="headline" style="color:var(--accent-2);">Manager Response</h3>
+        <p style="margin-top:8px; font-size:14px;">
+          "I have ordered a replacement battery pack. Use Scanner B in the meantime."
+        </p>
+        <div class="kv" style="margin-top:8px;">- Manager (Oct 12, 11:30 AM)</div>
+      </section>
+
+      <div class="btn-group" style="margin-top:24px;">
+        <a class="btn secondary" href="employee_error_log.html">Back to List</a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
